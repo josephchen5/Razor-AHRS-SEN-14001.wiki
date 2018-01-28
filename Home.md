@@ -30,5 +30,16 @@ Calibrating the accelerometer:
 找到 accel x max 後 在每個方向緩慢的移動，看看 x max 有沒有變化，然後紀錄 x max 數值
 
 # Extended magnetometer calibration
+## install Processing
+https://processing.org/download/
+安裝
+https://processing.org/tutorials/gettingstarted/
+
+cd processing-xxxx
+and run it:
+./processing
+cd processing-3.3/
+./processing
+
 
 
