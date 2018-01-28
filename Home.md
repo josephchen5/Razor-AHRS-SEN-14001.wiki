@@ -32,8 +32,5 @@ forked from Murphy3220/Razor-AHRS-SEN-14001
 2. 使用 Processing https://processing.org/tutorials/gettingstarted/
 * `cd processing-xxxx`
 * and run it:`./processing`
-cd processing-xxxx
-and run it:
-./processing
-cd processing-3.3/
-./processing
+* 範例 `cd ~/Documents/processing-3.3.6` and run it: `./processing`
+3. 
