@@ -32,7 +32,7 @@ Calibrating the accelerometer:
 # Extended magnetometer calibration
 ## install Processing
 https://processing.org/download/
-安裝
+* 安裝
 https://processing.org/tutorials/gettingstarted/
 
 cd processing-xxxx
