@@ -16,3 +16,19 @@ The code seems to work very well once the magnetometer is calibrated but I'm sur
 Sensor calibration Razor-AHRS Tutorial https://github.com/Razor-AHRS/razor-9dof-ahrs/wiki/Tutorial
 
 Standard calibration
+Serial Monitor
+bring up the Serial Monitor of Arduino under "Tools" → "Serial Monitor"  Set it to 57600 baud
+sending the string #oc
+You should now see output like this: 
+accel x,y,z (min/max) = -5.00/-1.00  25.00/29.00  225.00/232.00
+感測器座標定義  
+X axis 指向前方(pointing forward )
+Y axis 指向右方(pointing to the right)
+Z axis 指向下方(pointing down)
+Calibrating the accelerometer:
+將 X axis 指向下方(地心)， sending the string #oc ，找到 accel x max ，必須緩慢的移動，因為 We only want pure gravity!
+找到 accel x max 後 在每個方向緩慢的移動，看看 x max 有沒有變化，然後紀錄 x max 數值
+
+Extended magnetometer calibration
+
+
