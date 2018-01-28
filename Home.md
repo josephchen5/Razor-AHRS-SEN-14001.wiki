@@ -9,8 +9,10 @@ Im new to GitHub so please forgive me if something doesnt work or I havnt given 
 
 The code seems to work very well once the magnetometer is calibrated but I'm sure there are some improvements that can be made. With that said, please feel free to make improvements or suggestions and I will try to answer any questions that you have.
 
-`ls -l /dev|grep ttyACM `
-`sudo cp razor_imu_9dof.rules /etc/udev/rules.d `" razor_imu_9dof " 
+-> $ ls -l /dev|grep ttyACM 
+-> $ sudo cp razor_imu_9dof.rules /etc/udev/rules.d " razor_imu_9dof " 
 // serial port baud rate Razor_AHRS.ino #define OUTPUT__BAUD_RATE 57600
 
 Sensor calibration Razor-AHRS Tutorial https://github.com/Razor-AHRS/razor-9dof-ahrs/wiki/Tutorial
+
+
